@@ -1,0 +1,30 @@
+GUÍA TÉCNICA Y ESTRUCTURA - WARQUEST
+===================================
+
+Este documento explica cómo funciona el código de la App para que cualquier estudiante pueda entenderlo y modificarlo.
+
+1. ESTRUCTURA DE PANTALLAS (Screen State)
+----------------------------------------
+La App no usa librerías de navegación externas. Usamos un estado llamado `screen`:
+- 'AUTH': Pantallas de bienvenida, login y registro.
+- 'INICIO': Muestra el ranking del grupo activo.
+- 'RETOS': Cuadrícula de desafíos disponibles.
+- 'CHAT': Comunicación entre miembros del grupo.
+- 'PERFIL': Datos personales y opción de cerrar sesión.
+
+2. GESTIÓN DE DATOS (Simulación SQL)
+------------------------------------
+- `users`: Array de objetos que imita la tabla `usuario`.
+- `userGroups`: Diccionario que relaciona `id_user` con los grupos a los que pertenece (imita `miembro_grupo`).
+- `INITIAL_RANKINGS`: Datos precargados para que la App no parezca vacía.
+
+3. ESTILOS (Design System)
+--------------------------
+- Color Principal: #1b2d4f (Azul oscuro profundo)
+- Color de Acción: #ff3b30 (Rojo intenso)
+- Texto principal: Blanco (#fff)
+- Iconos: Ionicons (incluidos en Expo).
+
+4. LÓGICA DE GRUPOS (Sistema de Códigos)
+----------------------------------------
+Al unirse a un grupo, la App busca el código en `INITIAL_GROUPS`. Si coincide, añade el ID del grupo a la lista personal de ese usuario, permitiéndole ver el ranking de ese grupo concreto.
