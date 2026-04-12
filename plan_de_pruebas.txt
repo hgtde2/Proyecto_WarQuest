@@ -1,0 +1,37 @@
+PLAN DE PRUEBAS COMPLETO - WARQUEST
+==================================
+
+Este archivo sirve para verificar que todas las piezas de la App funcionan perfectamente. Las que tienen [x] significan que ya han sido superadas con éxito tras la actualización de la Base de Datos:
+
+[x] PRUEBA 1: REGISTRO DE NUEVO GUERRERO
+    - Acción: Ir a 'Crear cuenta', rellenar datos y pulsar 'Registrarse'.
+    - Resultado: Superado de manera oficial. La App creó la cuenta en XAMPP y mantuvo el inicio de sesión.
+
+[x] PRUEBA 2: LOGIN CON USUARIO EXISTENTE
+    - Acción: Cerrar sesión e intentar entrar con prueba@prueba.com / 1234.
+    - Resultado: Entra consultando el ID directamente con el backend mediante un SELECT en MySQL. Superado.
+
+[x] PRUEBA 3: CARGA MASIVA DE RETOS
+    - Acción: Entrar a la pestaña Retos y verificar que no son los MOCKS estáticos.
+    - Resultado: Superado. Hemos comprobado visualmente que cargan los 12 nuevos retos directamente desde la tabla `reto`.
+
+[x] PRUEBA 4: VALIDACIÓN DE FORMULARIOS VACÍOS
+    - Acción: Intenta registrarte dejando el nombre o el email en blanco.
+    - Resultado: Funcionó la medida de seguridad y salta la alerta de rellenar todos los campos sin crashear el backend.
+
+[x] PRUEBA 5: CERRAR SESIÓN (SEGURIDAD)
+    - Acción: En la pestaña de 'Perfil', pulsa en 'Cerrar sesión' o "Abandonar cuartel".
+    - Resultado: Superado. Te borra de la memoria del teléfono y exige nuevo log in.
+
+-- PENDIENTES DE PRUEBA / FUTURO DESARROLLO (AÚN POR CONECTAR CON SQL COMPLETAMENTE):
+
+[ ] PRUEBA 6: UNIRSE A GRUPO MEDIANTE CÓDIGO
+    - Acción: En la pestaña de Grupos, meter un código real de SQL.
+    - (Necesita conectar la función joinGroup al Backend con un POST).
+
+[ ] PRUEBA 7: COMPLETAR RETO Y GANAR PUNTOS
+    - (Necesita crear en el Backend el INSERT INTO reto_asignado para sumar puntos de forma permanente en XAMPP).
+
+[ ] PRUEBA 8: VERIFICACIÓN DE PRUEBA EN CHAT
+    - Acción: Enviar un mensaje de confirmación al grupo.
+    - (Requiere crear una tabla de chat grupal o websockets futuros).

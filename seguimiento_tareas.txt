@@ -1,0 +1,27 @@
+LISTA DE TAREAS Y OBJETIVOS (TODO LIST) - WARQUEST
+=============================================
+
+ESTADO ACTUAL: Prototipo Funcional II (Navegación, Chat, Grupos por código)
+
+TAFAS COMPLETADAS (HECHO ✅):
+- [x] Configuración de entorno Expo y Node.js.
+- [x] Diseño basado en Mockups (Colores #1b2d4f y #ff3b30).
+- [x] Sistema de navegación por pestañas (Inicio, Retos, Chat, Perfil).
+- [x] Lógica de Login y Registro (Usuarios locales).
+- [x] Unirse a grupos mediante códigos (Interfaz).
+- [x] Sistema de retos con suma de puntos.
+- [x] Chat grupal con envío automático de pruebas.
+- [x] PERSISTENCIA DE DATOS: Conexión con XAMPP (MySQL) gracias a Node.js (Servidor Backend), borrado de MOCK DATA estático y registro SQL en caliente.
+
+PRÓXIMAS TAREAS (PENDIENTE ⏳):
+- [ ] Crear pantalla para "CREAR GRUPO" y generar códigos aleatorios.
+- [ ] Implementar un historial de retos completados en el Perfil.
+- [ ] Añadir validación de pruebas (que los amigos puedan votar si el reto es válido).
+- [ ] Conectar la acción de "Unirse a Grupo" con el Backend para que sea permanente.
+- [ ] Integrar cámara real para sacar la foto del reto.
+- [ ] Notificaciones cuando un amigo te supera en el ranking.
+
+IDEAS PARA EL FUTURO (EXPANSIÓN 🚀):
+- [ ] Niveles de rango (Soldado, Sargento, General) según los puntos.
+- [ ] Retos de grupo (Misiones que deben hacer todos a la vez).
+- [ ] Tienda de recompensas visuales (marcos para el avatar).

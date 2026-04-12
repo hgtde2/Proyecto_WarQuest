@@ -1,0 +1,52 @@
+LOG DE DESARROLLO - WARQUEST
+=============================
+
+Este archivo sirve para llevar un control de los problemas encontrados y cómo los hemos ido solucionando durante el desarrollo de la App.
+
+-----------------------------------------------------------
+FECHA: 13/02/2026
+PROBLEMA: El teclado del móvil se cerraba solo cada vez que intentaba escribir una letra en el Login o Registro.
+SOLUCIÓN: 
+1. Movimos el código de las "pantallas" directamente al bloque principal. Antes estaban como funciones separadas y eso hacía que React se confundiera y reseteara el input cada vez que cambiabas una letra.
+2. Añadimos 'KeyboardAvoidingView' para que el teclado no tape los botones al abrirse.
+-----------------------------------------------------------
+FECHA: 13/02/2026
+PROBLEMA: La navegación del menú de abajo no iba bien y faltaban datos reales.
+SOLUCIÓN: 
+1. Arreglamos los enlaces de la barra inferior para que la pantalla de 'Grupos' funcionara por separado.
+2. Creamos un sistema para cambiar de grupo: ahora si pulsas "Los del pueblo", el ranking de amigos cambia y aparecen personas nuevas.
+-----------------------------------------------------------
+FECHA: 13/02/2026
+PROBLEMA: La aplicación era solo visual, no se podía entrar con usuario ni registrarse.
+SOLUCIÓN:
+1. Creamos una "base de datos" falsa dentro del código siguiendo tu archivo SQL.
+2. Programamos el botón de 'Entrar' para que compruebe si el correo y la contraseña son correctos.
+3. Programamos el botón de 'Registrarse' para que guarde al nuevo usuario y le deje entrar.
+-----------------------------------------------------------
+FECHA: 13/02/2026
+PROBLEMA: Los retos eran solo visuales, no se podían completar para ganar puntos.
+SOLUCIÓN:
+1. Convertimos las tarjetas de retos en botones ('TouchableOpacity').
+2. Creamos una función 'handleCompleteReto' que muestra una alerta de confirmación.
+3. Al confirmar, el sistema suma los puntos del reto al perfil del usuario y actualiza su puntuación en tiempo real.
+-----------------------------------------------------------
+FECHA: 13/02/2026
+PROBLEMA: Faltaba un chat y una forma de demostrar que los retos se habían hecho de verdad.
+SOLUCIÓN:
+1. Creamos una nueva pestaña llamada "Chat" (o Cuartel Chat).
+2. Hicimos que cuando alguien completa un reto, la App envíe automáticamente un mensaje al chat avisando a todos con un icono de vídeo 🎥.
+-----------------------------------------------------------
+FECHA: 13/02/2026
+PROBLEMA: Los nuevos usuarios veían grupos en los que no estaban (como los de Raúl).
+SOLUCIÓN:
+1. Ahora el sistema distingue entre usuarios. Si creas una cuenta nueva, aparecerás sin grupos al principio.
+2. Hemos creado una pantalla de "Añadir Grupo".
+3. Tienes que poner el código (ejemplo: ND83Q) para unirte a un grupo. Solo verás el ranking de los grupos a los que te hayas unido.
+-----------------------------------------------------------
+FECHA: 12/04/2026 (Actualización de Base de Datos)
+PROBLEMA: La aplicación funcionaba con datos "falsos" (MOCK_DATA) que se borraban al reiniciar. Necesitábamos conectarla a la base de datos real (warquest.sql) de tu ordenador.
+SOLUCIÓN (ARQUITECTURA CLIENTE-SERVIDOR):
+1. Las apps de móvil no pueden conectarse directamente a una base de datos MySQL por motivos de seguridad.
+2. Hemos diseñado un "Backend" (un servidor intermediario local en Node.js).
+3. Este backend será el "camarero" que toma las peticiones móviles (cliente) y saca los datos de tu ordenador (servidor MySQL mediante XAMPP u otro).
+-----------------------------------------------------------
