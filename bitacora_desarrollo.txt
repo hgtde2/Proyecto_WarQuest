@@ -43,3 +43,10 @@ SOLUCIÓN:
 2. Hemos creado una pantalla de "Añadir Grupo".
 3. Tienes que poner el código (ejemplo: ND83Q) para unirte a un grupo. Solo verás el ranking de los grupos a los que te hayas unido.
 -----------------------------------------------------------
+FECHA: 12/04/2026 (Actualización de Base de Datos)
+PROBLEMA: La aplicación funcionaba con datos "falsos" (MOCK_DATA) que se borraban al reiniciar. Necesitábamos conectarla a la base de datos real (warquest.sql) de tu ordenador.
+SOLUCIÓN (ARQUITECTURA CLIENTE-SERVIDOR):
+1. Las apps de móvil no pueden conectarse directamente a una base de datos MySQL por motivos de seguridad.
+2. Hemos diseñado un "Backend" (un servidor intermediario local en Node.js).
+3. Este backend será el "camarero" que toma las peticiones móviles (cliente) y saca los datos de tu ordenador (servidor MySQL mediante XAMPP u otro).
+-----------------------------------------------------------

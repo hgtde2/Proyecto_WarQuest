@@ -8,15 +8,16 @@ TAFAS COMPLETADAS (HECHO ✅):
 - [x] Diseño basado en Mockups (Colores #1b2d4f y #ff3b30).
 - [x] Sistema de navegación por pestañas (Inicio, Retos, Chat, Perfil).
 - [x] Lógica de Login y Registro (Usuarios locales).
-- [x] Unirse a grupos mediante códigos (ej: ND83Q).
+- [x] Unirse a grupos mediante códigos (Interfaz).
 - [x] Sistema de retos con suma de puntos.
 - [x] Chat grupal con envío automático de pruebas.
+- [x] PERSISTENCIA DE DATOS: Conexión con XAMPP (MySQL) gracias a Node.js (Servidor Backend), borrado de MOCK DATA estático y registro SQL en caliente.
 
 PRÓXIMAS TAREAS (PENDIENTE ⏳):
 - [ ] Crear pantalla para "CREAR GRUPO" y generar códigos aleatorios.
 - [ ] Implementar un historial de retos completados en el Perfil.
 - [ ] Añadir validación de pruebas (que los amigos puedan votar si el reto es válido).
-- [ ] Persistencia de datos (que al cerrar la app no se borren los nuevos usuarios).
+- [ ] Conectar la acción de "Unirse a Grupo" con el Backend para que sea permanente.
 - [ ] Integrar cámara real para sacar la foto del reto.
 - [ ] Notificaciones cuando un amigo te supera en el ranking.
 
